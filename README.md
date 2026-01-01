@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎙️ Voice-Activated Financial AI Agent
 
 A real-time, voice-interactive financial assistant powered by **Groq**, **LangGraph**, and **Llama 3**. This agent listens to your investment queries, analyzes live market data and news, and speaks back meaningful, data-backed insights.
@@ -67,3 +68,7 @@ python financial_agent.py
 - `llm.py`: Logic for the LangGraph agent and LLM initialization.
 - `helper_tools.py`: Definitions for financial and search tools.
 - `record_function.py`: Audio recording utility.
+=======
+# Financial-agent-
+Developed a Financial  AI agent that tells about the current market trends.
+>>>>>>> 64663fc4763e77e7d93ee654506194e1e0e38774
