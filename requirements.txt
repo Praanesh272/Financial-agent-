@@ -1,0 +1,13 @@
+groq==0.37.1
+langchain-groq==1.1.1
+langchain-community==0.4.1
+langchain-core==1.2.5
+langgraph==1.0.5
+tavily-python==0.7.17
+yfinance==1.0
+sounddevice==0.5.3
+scipy==1.15.1
+python-dotenv==1.2.1
+pyttsx3==2.99
+numpy==2.0.2
+langchain-tavily==0.2.16
